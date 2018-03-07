@@ -43,4 +43,4 @@ Cơ sở 5: Thu Cúc Clinic Bắc Ninh
 Cơ sở 6: Thu Cúc Clinic Long Biên
 Địa chỉ: 50 Ngô Gia Tự, Long Biên, Hà Nội.
 
-Nguồn: https://thammythucuc.com.vn/dia-chi-dieu-khac-long-may-uy-tin-o-ha-noi
+Nguồn: [https://thammythucuc.com.vn/dia-chi-dieu-khac-long-may-uy-tin-o-ha-noi](https://thammythucuc.com.vn/dia-chi-dieu-khac-long-may-uy-tin-o-ha-noi)
